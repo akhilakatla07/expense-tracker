@@ -21,3 +21,9 @@ A full-stack personal finance app to track daily expenses, manage budget, and ge
 cd server
 npm install
 node index.js
+## AI Development Experience - Code0 Usage
+1. Component Development: Used Code0 to generate Expense List & Chart components.
+2. API Creation: Used Code0 to scaffold Express APIs.
+3. Database Integration: Used Code0 to write Mongoose schema.
+4. Debugging: Used Code0 to debug CORS and MongoDB timeout.
+5. Refactoring: Used Code0 to refactor App.jsx to English UI.
