@@ -15,6 +15,13 @@ A full-stack personal finance app to track daily expenses, manage budget, and ge
 - Backend: Node.js, Express.js
 - Database: MongoDB Atlas (Mongoose)
 - Tools: VS Code, Code0 AI Extension, Git, GitHub
+## Architecture
+
+Frontend (React) -> Backend API (Express + Node) -> Database (MongoDB Atlas)
+
+- Client: React + Vite, form + list UI
+- Server: Express routes, /api/expenses
+- Database: MongoDB, Expense model (title, amount, category, date)
 
 ## Setup & Run
 ### Backend
