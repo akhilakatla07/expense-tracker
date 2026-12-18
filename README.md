@@ -1,4 +1,5 @@
 # Expense Tracker - MERN Stack
+![App Screenshot](screenshots/screenshots.png)
 A full-stack personal finance app to track daily expenses, manage budget, and get smart AI insights.
 
 ## Features
